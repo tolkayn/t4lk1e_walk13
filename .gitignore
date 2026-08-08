@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+log_activity.log
+log_activity.log.lock
+.claude/settings.local.json
+_archive_original_assignment/
